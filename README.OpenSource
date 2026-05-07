@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "PDFium",
+        "License": "BSD-3-Clause;Apache-2.0",
+        "License File": "LICENSE;LICENSE",
+        "Version Number": "66c6bc40966122935d37eef739deb988581214d4",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://pdfium.googlesource.com/pdfium.git@66c6bc40966122935d37eef739deb988581214d4",
+        "Description": "PDF 渲染引擎"
+    }
+]
